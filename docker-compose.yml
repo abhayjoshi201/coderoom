@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: CODEROOM-web
+    ports:
+      - "3001:80" # host:container  (was 3000:80)
+    restart: unless-stopped
